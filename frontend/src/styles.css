@@ -1,0 +1,12 @@
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { margin: 0; font-family: Inter, Arial, sans-serif; background: #0b1220; color: #e5e7eb; }
+.card { background: #121a2b; border: 1px solid #1f2937; border-radius: 12px; padding: 1rem; }
+.table th,.table td{padding:.6rem;border-bottom:1px solid #1f2937;text-align:left}
+input,select{background:#0f172a;color:#fff;border:1px solid #334155;border-radius:8px;padding:.5rem}
+button{border:none;border-radius:8px;padding:.5rem .8rem;cursor:pointer}
+.btn{background:#2563eb;color:#fff}.btn-danger{background:#dc2626;color:#fff}.btn-muted{background:#334155;color:#fff}
+.layout{display:grid;grid-template-columns:240px 1fr;min-height:100vh}.sidebar{background:#0f172a;padding:1rem}.content{padding:1rem}
+@media (max-width: 900px){.layout{grid-template-columns:1fr}.sidebar{display:flex;gap:.4rem;overflow:auto}}
